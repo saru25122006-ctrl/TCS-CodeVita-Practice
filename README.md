@@ -1,6 +1,3 @@
-# TCS-CodeVita-Practice
-A learning repository to document programming practice, problem-solving exercises, and progress for TCS CodeVita.
-
 # TCS CodeVita Practice Repository
 
 This repository is created to document my programming learning journey and problem-solving activities for TCS CodeVita.
